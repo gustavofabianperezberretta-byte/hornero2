@@ -1,0 +1,14 @@
+# KiCad - temporales/backups/cache
+*-backups/
+_autosave-*
+*.tmp
+*.bak
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_sch~
+*.kicad_pcb~
+fp-info-cache
+
+# Preferencias locales (no portables)
+*.kicad_prl
